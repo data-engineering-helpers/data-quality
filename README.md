@@ -39,6 +39,7 @@ Material for Data Quality in a Data Engineering perspective
   * [SODA](#soda)
   * [Google Common Expression Language](#google-common-expression-language)
   * [Provero](#provero)
+  * [odcr](#odcr)
   * [Pydantic](#pydantic)
   * [Glue Data Quality](#glue-data-quality)
 
@@ -423,6 +424,20 @@ Provero is a vendor-neutral, declarative data quality engine.
 Define checks in YAML, run them anywhere. It ships with 16 built-in check types,
 a SQL batch optimizer, anomaly detection, and data contract support.
 Connectors are available for DuckDB, PostgreSQL, Snowflake, and BigQuery.
+Licensed under the Apache License 2.0.
+
+## odcr
+* GitHub page: https://github.com/sulfibashy/odcr
+* Documentation: https://sulfibashy.github.io/odcr/
+
+odcr (Open Data Contract Runtime) enforces
+[Open Data Contract Standard (ODCS)](#open-data-contract-standard-odcs) contracts
+where data lands, as a quality gate in batch, CDC, streaming (Kafka, Event Hubs)
+and file pipelines. It checks the ODCS quality rules, freshness from `slaProperties`
+and row counts against earlier loads, reconciles source and target, and stops
+the pipeline or alerts the owners when a contract breaks.
+Connectors are available for 27 platforms, including SQL Server, Oracle, PostgreSQL,
+Databricks, Snowflake, BigQuery and DuckDB, with Airflow, Dagster and Prefect integrations.
 Licensed under the Apache License 2.0.
 
 ## Pydantic
